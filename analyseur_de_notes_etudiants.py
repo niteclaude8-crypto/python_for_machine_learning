@@ -5,7 +5,7 @@ import random as rd
 etudiants = [
     {
         "nom":"Alice",
-        "notes":[15,12,18,14],
+        "notes":[15,2,18,14],
     },
     {
         "nom":"Bob",
@@ -13,11 +13,11 @@ etudiants = [
     },
     {
         "nom":"Chloé",
-        "notes":[17,19,16,18],
+        "notes":[17,19,16,8],
     },
     {
         "nom":"David",
-        "notes":[10,14,12,9,],
+        "notes":[10,14,12,19],
     },
     {
         "nom":"Emma",
@@ -69,9 +69,7 @@ def analyse ():
             
             n= len(etudiant["notes"])
             #print(n)
-            
             moy = moy_tab[index]
-            
             #print("moy " ,moy)
             
             for note in etudiant["notes"]:
